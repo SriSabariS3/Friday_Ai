@@ -1,0 +1,14 @@
+streamlit>=1.40
+ollama>=0.4
+faster-whisper>=1.0
+edge-tts>=6.1
+numpy
+pandas
+openpyxl
+pypdf
+python-docx
+pillow
+opencv-python-headless
+requests
+sounddevice 
+av>=14,<17

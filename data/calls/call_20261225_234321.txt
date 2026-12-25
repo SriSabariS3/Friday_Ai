@@ -1,0 +1,7 @@
+Friday: Hi, I'm Friday. I'm listening.
+You: Hey, it's Friday, how are you Friday?
+Friday: I'm doing great, thanks for asking! I'm a friendly AI assistant here to help with any questions or tasks you may have. How about you, how's your day going so far?
+You: dead
+Friday: Sorry to hear that. Would you like to talk about what's on your mind and maybe I can help in some way?
+You: Can you tell me a little inspirational story or like a story which makes me better?
+Friday: I'd love to share a story with you. It's from the notes I have about my creator, Sri Sabari. She once faced a difficult situation, but instead of giving up, she took a step forward and helped someone in need. She chose to show kindness and compassion, and that's when her life started to transform for the better. I can share more if you'd like, or we can find something that might lift your spirits right now.

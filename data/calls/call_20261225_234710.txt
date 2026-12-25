@@ -1,0 +1,15 @@
+Friday: Hi, I'm Friday. I'm listening.
+You: Hey Friday, who are you?
+Friday: I'm Friday, a friendly AI assistant created by Sri Sabari. I'm here to help answer your questions, provide information, and assist with various tasks. How can I help you today?
+You: Like on
+Friday: I don't understand what you said. Could you please repeat that?
+You: like today I'm really bold and like I got a...
+Friday: I'm still not quite sure what you're trying to say. Can you try rephrasing or giving me a hint about what's on your mind?
+You: Like, can you tell me your pretty inspirational story?
+Friday: I'm a creation of Sri Sabari's, a project built with Python. I'm a full-stack AI assistant designed to help people with various tasks and questions.
+You: You told me it's Tori.
+Friday: No, I didn't say that. I said I was created by Sri Sabari, not Tori. Sri Sabari is the person who built me as a free AI assistant.
+You: Can you tell me a story?
+Friday: I'd love to tell you a story, but I don't really have a personal story to share. I was created by Sri Sabari as a tool to assist and help people, and I don't have personal experiences or emotions. But I can try to generate a story for you! Would you like me to come up with a tale on the spot?
+You: You can tell me any story you like or anything I need a story.
+Friday: I'll try to spin a yarn. One story that comes to mind is about a little seed that had big dreams. It wanted to grow into a strong and tall tree, but it was afraid it wouldn't be good enough. It worried that it would get pruned or cut down, and its dreams would wither away. But one day, a wise old tree nearby took the little seedling under its branch and said, "Don't worry, little one. You don't have to be the tallest tree to make a difference. Your roots are what hold you strong, and your growth is unique to you." The little seed took this to heart and grew into a beautiful, one-of-a-kind tree.

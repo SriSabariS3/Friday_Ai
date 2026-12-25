@@ -1,0 +1,11 @@
+Friday: Hi, I'm Friday. I'm listening.
+You: Do you know who is Resubri?
+Friday: I don't have information about Resubri, and I couldn't find any mention of it in the notes I have about my creator, Sri Sabari.
+You: Okay, when your creator has created the date.
+Friday: I couldn't find any information about the date Friday was created, but I can tell you that Sri Sabari created me, as stated in my notes file.
+You: Okay.
+Friday: I'm ready to help, is there something on your mind that you'd like to chat about?
+You: Like, I need to apply for many jobs. Can you help me in that? Like, for playing my jobs?
+Friday: I can assist you with tasks related to job applications, such as generating resume templates, practicing interview questions, or even helping you organize your job search materials. Which specific task would you like help with?
+You: Okay, goodbye, I'll talk to you later.
+Friday: It was nice chatting with you. I'll be here when you're ready to talk again. Have a great day!
